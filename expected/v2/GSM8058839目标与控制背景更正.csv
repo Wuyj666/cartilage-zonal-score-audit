@@ -1,0 +1,5 @@
+﻿GSM,module,target_nonzero_genes,control_nonzero_genes,target_mean_logCP10k,control_mean_logCP10k,module_score,nonzero_controls
+GSM8058839,SZ,0,0,0.0,0.0,0.0,
+GSM8058839,MZ,0,0,0.0,0.0,0.0,
+GSM8058839,DZ,0,0,0.0,0.0,0.0,
+GSM8058839,CZ,0,1,0.0,0.016167103427831498,-0.016167103427831498,SEPTIN7

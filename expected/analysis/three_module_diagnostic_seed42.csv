@@ -1,0 +1,17 @@
+﻿platform,donor,classes,matching,SZ_recall,donor_contrast_estimable
+normal_array,71,four_modules,0.3333333333333333,1.0,True
+normal_array,71,three_modules,0.6666666666666666,1.0,True
+normal_array,77,four_modules,0.3333333333333333,0.0,False
+normal_array,77,three_modules,0.3333333333333333,0.0,False
+normal_array,91,four_modules,0.6666666666666666,1.0,True
+normal_array,91,three_modules,0.6666666666666666,1.0,True
+normal_array,93,four_modules,0.3333333333333333,0.0,False
+normal_array,93,three_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA1,four_modules,0.16666666666666666,0.0,False
+GeoSeq,SOA1,three_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA2,four_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA2,three_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA3,four_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA3,three_modules,0.3333333333333333,0.0,False
+GeoSeq,SOA4,four_modules,0.0,0.0,False
+GeoSeq,SOA4,three_modules,0.0,0.0,False

@@ -1,0 +1,9 @@
+﻿platform,mode,score,expected,present,missing
+GSE220243_two_libraries,faithful,SZ,10,10,
+GSE220243_two_libraries,faithful,MZ,11,11,
+GSE220243_two_libraries,faithful,DZ,10,10,
+GSE220243_two_libraries,faithful,CZ,10,10,
+GSE220243_two_libraries,audit,SZ,10,10,
+GSE220243_two_libraries,audit,MZ,11,11,
+GSE220243_two_libraries,audit,DZ,10,10,
+GSE220243_two_libraries,audit,CZ,10,10,

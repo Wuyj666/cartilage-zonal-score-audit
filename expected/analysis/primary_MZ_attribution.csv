@@ -1,0 +1,4 @@
+﻿platform,unit,module,mean_paired_shift,min_paired_shift,max_paired_shift,positive_seeds,negative_seeds,within_condition_RMS,absolute_mean_to_RMS,decision
+single_cell,normal,MZ,-0.026032945460280375,-0.22639895924213405,0.09809255692484631,4,3,0.09025159180250392,0.28844860174043074,finite_control_draw_dominant
+single_cell,OA,MZ,-0.02950125479353021,-0.2017904065005489,0.06568647274239447,2,5,0.07718004229490212,0.3822394224766941,finite_control_draw_dominant
+GeoSeq,OA_donor_weighted,MZ,-0.0023501207667879854,-0.026762829227939072,0.019520656981427326,3,4,0.01909359052172717,0.12308427606183932,finite_control_draw_dominant

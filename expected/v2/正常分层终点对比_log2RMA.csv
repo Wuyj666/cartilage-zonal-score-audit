@@ -1,0 +1,17 @@
+﻿mode,donor,gene,scale,D_anat_log2,D_score_log2,SZ_layers
+faithful,71,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.1419999999999999,0.040000000000000036,2
+faithful,71,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,2.9615,2.6094999999999997,2
+faithful,77,MMP13,log2 RMA probe signal; no transcript-share estimate,0.05149999999999988,,0
+faithful,77,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,0.27449999999999974,,0
+faithful,91,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.09699999999999998,-0.09699999999999998,1
+faithful,91,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,0.6139999999999999,0.6139999999999999,1
+faithful,93,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.30699999999999994,,0
+faithful,93,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,1.0750000000000002,,0
+audit,71,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.1419999999999999,0.040000000000000036,2
+audit,71,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,2.9615,2.6094999999999997,2
+audit,77,MMP13,log2 RMA probe signal; no transcript-share estimate,0.05149999999999988,,0
+audit,77,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,0.27449999999999974,,0
+audit,91,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.09699999999999998,-0.09699999999999998,1
+audit,91,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,0.6139999999999999,0.6139999999999999,1
+audit,93,MMP13,log2 RMA probe signal; no transcript-share estimate,-0.30699999999999994,,0
+audit,93,ADAMTS5,log2 RMA probe signal; no transcript-share estimate,1.0750000000000002,,0

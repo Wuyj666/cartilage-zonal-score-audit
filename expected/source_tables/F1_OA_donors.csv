@@ -1,0 +1,5 @@
+﻿branch,scheme,donor,balanced_accuracy,complete_regions,CZ_rate
+D_QC_and_background,mean_log,SOA1,0.1666666666666666,2,0.5
+D_QC_and_background,mean_log,SOA2,0.3333333333333333,2,0.3333333333333333
+D_QC_and_background,mean_log,SOA3,0.3333333333333333,1,0.3333333333333333
+D_QC_and_background,mean_log,SOA4,0.0,1,0.3333333333333333

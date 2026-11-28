@@ -1,0 +1,13 @@
+﻿branch,scheme,mean_accuracy,donors,regions,common_region_accuracy
+A_baseline,mean_log,0.25,4,7,0.25
+A_baseline,median_log,0.125,4,7,0.0833333333333333
+A_baseline,pooled_counts,0.25,4,7,0.25
+B_QC_only,mean_log,0.25,4,6,0.25
+B_QC_only,median_log,0.0833333333333333,4,6,0.0833333333333333
+B_QC_only,pooled_counts,0.25,4,6,0.25
+C_background_only,mean_log,0.2083333333333333,4,7,0.2083333333333333
+C_background_only,median_log,0.2499999999999999,4,7,0.2083333333333333
+C_background_only,pooled_counts,0.25,4,7,0.25
+D_QC_and_background,mean_log,0.2083333333333333,4,6,0.2083333333333333
+D_QC_and_background,median_log,0.2083333333333333,4,6,0.2083333333333333
+D_QC_and_background,pooled_counts,0.25,4,6,0.25

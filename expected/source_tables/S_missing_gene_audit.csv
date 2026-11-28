@@ -1,0 +1,3 @@
+﻿gene,official_names_and_id,matching_matrix_rows,present_in_declared_GENCODE,action
+DKK1,DKK1;SK;DKK-1;ENSG00000107984,,True,No identifier repair possible; do not substitute readthrough or impute zero
+BGLAP,BGLAP;OCN;BGP;ENSG00000242252,,True,No identifier repair possible; do not substitute readthrough or impute zero
