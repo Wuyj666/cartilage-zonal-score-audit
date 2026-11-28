@@ -1,0 +1,23 @@
+{
+  "normal_mean": 0.41666666666666663,
+  "OA_current_mean": 0.20833333333333331,
+  "normal_confusion_rows_sum": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "OA_confusion_rows_sum": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "normal_donors": 4,
+  "OA_donors": 4,
+  "OA_regions": 6,
+  "OA_layers": 18,
+  "normal_SZ_peaks": 4,
+  "normal_DZ_peaks": 4,
+  "normal_MZ_peaks": 1,
+  "OA_SZ_peaks": 3,
+  "OA_DZ_peaks": 1
+}

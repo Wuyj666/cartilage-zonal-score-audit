@@ -1,0 +1,43 @@
+       GSM module  target_nonzero_genes  control_nonzero_genes  target_mean_logCP10k  control_mean_logCP10k  module_score nonzero_controls
+GSM8058839     SZ                     0                      0                   0.0               0.000000      0.000000                 
+GSM8058839     MZ                     0                      0                   0.0               0.000000      0.000000                 
+GSM8058839     DZ                     0                      0                   0.0               0.000000      0.000000                 
+GSM8058839     CZ                     0                      1                   0.0               0.016167     -0.016167          SEPTIN7
+ gene         official_names_and_id matching_matrix_rows  present_in_declared_GENCODE                                                                      action
+ DKK1 DKK1;SK;DKK-1;ENSG00000107984                                              True No identifier repair possible; do not substitute readthrough or impute zero
+BGLAP BGLAP;OCN;BGP;ENSG00000242252                                              True No identifier repair possible; do not substitute readthrough or impute zero
+             branch        scheme  mean_accuracy  donors  regions  common_region_accuracy
+         A_baseline      mean_log       0.250000       4        7                0.250000
+         A_baseline    median_log       0.125000       4        7                0.083333
+         A_baseline pooled_counts       0.250000       4        7                0.250000
+          B_QC_only      mean_log       0.250000       4        6                0.250000
+          B_QC_only    median_log       0.083333       4        6                0.083333
+          B_QC_only pooled_counts       0.250000       4        6                0.250000
+  C_background_only      mean_log       0.208333       4        7                0.208333
+  C_background_only    median_log       0.250000       4        7                0.208333
+  C_background_only pooled_counts       0.250000       4        7                0.250000
+D_QC_and_background      mean_log       0.208333       4        6                0.208333
+D_QC_and_background    median_log       0.208333       4        6                0.208333
+D_QC_and_background pooled_counts       0.250000       4        6                0.250000
+             branch   scheme donor  balanced_accuracy  complete_regions  CZ_rate
+         A_baseline mean_log   SC1           0.000000                 1 0.666667
+         A_baseline mean_log  SOA1           0.166667                 2 0.500000
+         A_baseline mean_log  SOA2           0.500000                 2 0.166667
+         A_baseline mean_log  SOA3           0.333333                 1 0.333333
+         A_baseline mean_log  SOA4           0.000000                 2 0.166667
+          B_QC_only mean_log   SC1           0.000000                 1 0.666667
+          B_QC_only mean_log  SOA1           0.166667                 2 0.500000
+          B_QC_only mean_log  SOA2           0.500000                 2 0.166667
+          B_QC_only mean_log  SOA3           0.333333                 1 0.333333
+          B_QC_only mean_log  SOA4           0.000000                 1 0.000000
+  C_background_only mean_log   SC1           0.333333                 1 0.333333
+  C_background_only mean_log  SOA1           0.166667                 2 0.500000
+  C_background_only mean_log  SOA2           0.333333                 2 0.333333
+  C_background_only mean_log  SOA3           0.333333                 1 0.333333
+  C_background_only mean_log  SOA4           0.000000                 2 0.333333
+D_QC_and_background mean_log   SC1           0.333333                 1 0.333333
+D_QC_and_background mean_log  SOA1           0.166667                 2 0.500000
+D_QC_and_background mean_log  SOA2           0.333333                 2 0.333333
+D_QC_and_background mean_log  SOA3           0.333333                 1 0.333333
+D_QC_and_background mean_log  SOA4           0.000000                 1 0.333333
+{'elapsed_seconds': 2.5409136999951443, 'QC_removed': ['GSM8058771', 'GSM8058839'], 'QC_stress_same_retention': True, 'v1_control_sets_exact_match': True, 'v1_donor_accuracy_exact_match': True, 'remaining_libraries': 122}

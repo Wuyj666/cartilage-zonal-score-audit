@@ -1,0 +1,61 @@
+reading normal
+{PACKAGE}\code\oa01_v2_sc.py:13: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+             That means the default return type will be a sparse array.
+             Unless you use * instead of @, ** for matrix power, or you depend
+             on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+             See the spmatrix to sparray migration guide for details.
+             https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+             
+  x=mmread(gzip.open(WORK/(kind+'_matrix.mtx.gz'),'rb')).T.tocsr();assert x.shape[1]==len(f)
+QC normal (3942, 33538) scrublet start
+retained normal 3929
+reading OA
+{PACKAGE}\code\oa01_v2_sc.py:13: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+             That means the default return type will be a sparse array.
+             Unless you use * instead of @, ** for matrix power, or you depend
+             on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+             See the spmatrix to sparray migration guide for details.
+             https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+             
+  x=mmread(gzip.open(WORK/(kind+'_matrix.mtx.gz'),'rb')).T.tocsr();assert x.shape[1]==len(f)
+QC OA (6480, 36601) scrublet start
+retained OA 6480
+       GSM library  original_cells  basic_QC_cells  doublets_removed  retained_cells  scrublet_threshold  auto_threshold_valid  expected_doublet_rate nearest_neighbors  random_state
+GSM6797150  normal            4015            3942                13            3929            0.680186                  True                    0.1             exact            42
+GSM6797157      OA            6566            6480                 0            6480            0.605317                  True                    0.1             exact            42
+library module  cells  mean_absolute_difference  max_absolute_difference  signed_mean_difference  label_change_fraction
+     OA     SZ   6480                  0.028044                 0.154988               -0.014016               0.041358
+     OA     MZ   6480                  0.202564                 0.430110               -0.201790               0.041358
+     OA     DZ   6480                  0.020503                 0.112931               -0.006385               0.041358
+     OA     CZ   6480                  0.035553                 0.206732               -0.014831               0.041358
+ normal     SZ   3929                  0.021431                 0.137219               -0.016239               0.063629
+ normal     MZ   3929                  0.226476                 0.426023               -0.226399               0.063629
+ normal     DZ   3929                  0.014739                 0.102540               -0.005424               0.063629
+ normal     CZ   3929                  0.027763                 0.190655               -0.017828               0.063629
+library     mode     label  n_cells  fraction
+     OA faithful        SZ      896  0.138272
+     OA faithful        MZ     5426  0.837346
+     OA faithful        DZ        4  0.000617
+     OA faithful        CZ      154  0.023765
+     OA faithful Ambiguous        0  0.000000
+     OA    audit        SZ     1103  0.170216
+     OA    audit        MZ     5167  0.797377
+     OA    audit        DZ        8  0.001235
+     OA    audit        CZ      202  0.031173
+     OA    audit Ambiguous        0  0.000000
+ normal faithful        SZ      980  0.249427
+ normal faithful        MZ     2887  0.734793
+ normal faithful        DZ        1  0.000255
+ normal faithful        CZ       61  0.015526
+ normal faithful Ambiguous        0  0.000000
+ normal    audit        SZ     1187  0.302112
+ normal    audit        MZ     2639  0.671672
+ normal    audit        DZ        2  0.000509
+ normal    audit        CZ      101  0.025706
+ normal    audit Ambiguous        0  0.000000
+module  faithful_n  audit_n  jaccard faithful_endpoint_controls audit_endpoint_controls
+    SZ         200      200 0.433692                                                   
+    MZ         100       99 0.372414                                                   
+    DZ         350      350 0.333333                                                   
+    CZ         200      200 0.186944                                                   
+{'elapsed_seconds': 24.86727339999925, 'shape': [10409, 37407], 'nnz': 26498738, 'sparse_bytes': 318026496, 'python': '3.14.6', 'scrublet': '0.2.3', 'plan_sha256': 'addb2637fa1adb744c3e4c0cf622987753fcda7a9cf5ddeee67983efdb3cfb91', 'code_sha256': '83b8d6de7cfdde05a2f746d2f46e642808b59d6039b818ea455dd68104300c65'}

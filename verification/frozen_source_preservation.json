@@ -1,0 +1,86 @@
+[
+  {
+    "kind": "frozen_plan",
+    "file": "冻结方案_v1.md",
+    "identical": true,
+    "sha256": "237d4bacd75ded173685ad8014109a7589f6b7f73a58eb8ba2466354cf551507"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证参数_v2.1_标识勘误.json",
+    "identical": true,
+    "sha256": "0711d95c8c45bd4a4db5906623e975bbd2133bece39c18b3515fc29d29d9cda6"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证参数_v2.json",
+    "identical": true,
+    "sha256": "f163245d1957910cd0ff0ce33be3fad0b4dabfb8bf2f97cc7d582feff96d02fc"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证参数_v3.json",
+    "identical": true,
+    "sha256": "d9a1fb7a062ad37373b223c2c7eb4acf31f78b7e6045e0997e52164181a06ef2"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证方案_v2.1_标识勘误.md",
+    "identical": true,
+    "sha256": "e0ee29752e7d9f0d335dc4accde0f1e6a9c0ba0abb04b887a46a345e672744e5"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证方案_v2.md",
+    "identical": true,
+    "sha256": "addb2637fa1adb744c3e4c0cf622987753fcda7a9cf5ddeee67983efdb3cfb91"
+  },
+  {
+    "kind": "frozen_plan",
+    "file": "验证方案_v3_有限多种子.md",
+    "identical": true,
+    "sha256": "b170991dbde45768e7c4d973c3667fb40e0c6732c1a23d9dd2b92a8b0b9e04b1"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_revision_analyze.py",
+    "identical": true,
+    "sha256": "224f5e0f62934fc380f75455d06d60ed2948c3edbbcdc7250aa727d58da2adb4"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_revision_figures.py",
+    "identical": true,
+    "sha256": "e3db26f96c6906be36c0066d8886de8b24ebeb1c25aaee3f96d248c4ab218eb0"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_revision_multiseed_figure.py",
+    "identical": true,
+    "sha256": "05a9854fc8d7512d414e6c24b3cf8485a1c08553aad9feb08f10073e7839d637"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_v2_array.py",
+    "identical": true,
+    "sha256": "97632d4f92c05e1939865da344698787bd4967e7801e27528b02ecc1bef9002a"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_v2_bulk.py",
+    "identical": true,
+    "sha256": "a9d8cabc7a30ad8f0c78daf2c72994b0016b573f46e2452c048d3d958fdc77d8"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_v2_common.py",
+    "identical": true,
+    "sha256": "ae9a395ee24c4243da20cc1ae10bcf846378f71a8796fda7664afeea495607ae"
+  },
+  {
+    "kind": "unchanged_analysis_script",
+    "file": "oa01_v2_sc.py",
+    "identical": true,
+    "sha256": "83b8d6de7cfdde05a2f746d2f46e642808b59d6039b818ea455dd68104300c65"
+  }
+]

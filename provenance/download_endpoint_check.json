@@ -1,0 +1,65 @@
+[
+  {
+    "file": "GSE254844_processed_counts.txt.gz",
+    "status": 200,
+    "length": "1897067",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254844/suppl/GSE254844_processed_counts.txt.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "GSE39795_series_matrix.txt.gz",
+    "status": 200,
+    "length": "862492",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE39nnn/GSE39795/matrix/GSE39795_series_matrix.txt.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "GPL6244.txt",
+    "status": 200,
+    "length": null,
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL6244&targ=self&form=text&view=full",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "normal_matrix.mtx.gz",
+    "status": 200,
+    "length": "41106970",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797150/suppl/GSM6797150_CartNorm3_matrix.mtx.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "normal_features.tsv.gz",
+    "status": 200,
+    "length": "270601",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797150/suppl/GSM6797150_CartNorm3_features.tsv.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "normal_barcodes.tsv.gz",
+    "status": 200,
+    "length": "18480",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797150/suppl/GSM6797150_CartNorm3_barcodes.tsv.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "OA_matrix.mtx.gz",
+    "status": 200,
+    "length": "44394085",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797157/suppl/GSM6797157_CartOA4_matrix.mtx.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "OA_features.tsv.gz",
+    "status": 200,
+    "length": "294504",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797157/suppl/GSM6797157_CartOA4_features.tsv.gz",
+    "check": "HEAD only; existing verified local input reused"
+  },
+  {
+    "file": "OA_barcodes.tsv.gz",
+    "status": 200,
+    "length": "28745",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM6797nnn/GSM6797157/suppl/GSM6797157_CartOA4_barcodes.tsv.gz",
+    "check": "HEAD only; existing verified local input reused"
+  }
+]

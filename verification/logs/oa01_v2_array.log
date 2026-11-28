@@ -1,0 +1,20 @@
+{'input_probes': 28869, 'unambiguous_retained_probes': 22153, 'genes_after_probe_median': 21408, 'samples': 12, 'input_scale': 'log2 RMA; lowest 30% variance probes previously removed', 'scoring_scale': 'log2 RMA times ln(2)', 'elapsed_seconds': 4.123917300006724, 'coverage_summary': "{('CZ', 'ambiguous_annotation'): 1, ('CZ', 'available'): 9, ('DZ', 'available'): 10, ('MZ', 'available'): 11, ('SZ', 'available'): 10}"}
+    mode donor  balanced_accuracy  CZ_rate
+faithful    71           0.333333 0.333333
+faithful    77           0.333333 0.333333
+faithful    91           0.666667 0.000000
+faithful    93           0.333333 0.000000
+   audit    71           0.333333 0.333333
+   audit    77           0.333333 0.333333
+   audit    91           0.666667 0.000000
+   audit    93           0.333333 0.000000
+score  gene               status platform_probes unambiguous_matrix_probes
+   CZ BGLAP ambiguous_annotation         7906140                          
+                within_module_peak  cross_module_correct
+mode     layer                                          
+audit    DZ                   1.00                  0.00
+         MZ                   0.25                  0.75
+         SZ                   1.00                  0.50
+faithful DZ                   1.00                  0.00
+         MZ                   0.25                  0.75
+         SZ                   1.00                  0.50

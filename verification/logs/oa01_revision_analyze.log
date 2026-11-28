@@ -1,0 +1,58 @@
+Reconstructing fixed single-cell input
+{PACKAGE}\code\oa01_revision_analyze.py:51: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+             That means the default return type will be a sparse array.
+             Unless you use * instead of @, ** for matrix power, or you depend
+             on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+             See the spmatrix to sparray migration guide for details.
+             https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+             
+  f=pd.read_csv(W/(lib+'_features.tsv.gz'),sep='\t',header=None,names=['ensembl','symbol','type']);x=mmread(gzip.open(W/(lib+'_matrix.mtx.gz'),'rb')).T.tocsr();bar=pd.read_csv(W/(lib+'_barcodes.tsv.gz'),sep='\t',header=None)[0];q=qc[qc.library==lib].set_index('barcode').loc[bar].reset_index();keep=q.retained.to_numpy();x=x[keep].astype(float);fmask=f.type.eq('Gene Expression').to_numpy();x=x[:,fmask];f=f[fmask]
+{PACKAGE}\code\oa01_revision_analyze.py:51: DeprecationWarning: The default value for `spmatrix` is changing to `False` in v1.20.
+             That means the default return type will be a sparse array.
+             Unless you use * instead of @, ** for matrix power, or you depend
+             on 2D shapes from e.g. `A.sum(axis=0)` it may not matter to you.
+             See the spmatrix to sparray migration guide for details.
+             https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+             
+  f=pd.read_csv(W/(lib+'_features.tsv.gz'),sep='\t',header=None,names=['ensembl','symbol','type']);x=mmread(gzip.open(W/(lib+'_matrix.mtx.gz'),'rb')).T.tocsr();bar=pd.read_csv(W/(lib+'_barcodes.tsv.gz'),sep='\t',header=None)[0];q=qc[qc.library==lib].set_index('barcode').loc[bar].reset_index();keep=q.retained.to_numpy();x=x[keep].astype(float);fmask=f.type.eq('Gene Expression').to_numpy();x=x[:,fmask];f=f[fmask]
+sc seed 0 complete
+sc seed 1 complete
+sc seed 2 complete
+sc seed 7 complete
+sc seed 42 complete
+sc seed 100 complete
+sc seed 20261118 complete
+Geo-seq fixed-input comparisons
+   platform              unit module  mean_paired_shift  min_paired_shift  max_paired_shift  positive_seeds  negative_seeds  within_condition_RMS  absolute_mean_to_RMS                     decision
+single_cell            normal     MZ          -0.026033         -0.226399          0.098093               4               3              0.090252              0.288449 finite_control_draw_dominant
+single_cell                OA     MZ          -0.029501         -0.201790          0.065686               2               5              0.077180              0.382239 finite_control_draw_dominant
+     GeoSeq OA_donor_weighted     MZ          -0.002350         -0.026763          0.019521               3               4              0.019094              0.123084 finite_control_draw_dominant
+    platform condition     seed  matching  SZ_recall  donors_all_NE  donors_estimable
+      GeoSeq         B        0  0.250000       0.00              4                 0
+      GeoSeq         B        1  0.208333       0.00              4                 0
+      GeoSeq         B        2  0.208333       0.00              4                 0
+      GeoSeq         B        7  0.208333       0.00              4                 0
+      GeoSeq         B       42  0.250000       0.00              4                 0
+      GeoSeq         B      100  0.208333       0.00              4                 0
+      GeoSeq         B 20261118  0.208333       0.00              4                 0
+      GeoSeq         D        0  0.208333       0.00              4                 0
+      GeoSeq         D        1  0.208333       0.00              4                 0
+      GeoSeq         D        2  0.208333       0.00              4                 0
+      GeoSeq         D        7  0.250000       0.00              4                 0
+      GeoSeq         D       42  0.208333       0.00              4                 0
+      GeoSeq         D      100  0.166667       0.00              4                 0
+      GeoSeq         D 20261118  0.208333       0.00              4                 0
+normal_array     audit        0  0.416667       0.50              2                 2
+normal_array     audit        1  0.416667       0.50              2                 2
+normal_array     audit        2  0.416667       0.50              2                 2
+normal_array     audit        7  0.416667       0.50              2                 2
+normal_array     audit       42  0.416667       0.50              2                 2
+normal_array     audit      100  0.416667       0.50              2                 2
+normal_array     audit 20261118  0.333333       0.25              3                 1
+                            matching  SZ_recall  donor_contrast_estimable
+platform     classes                                                     
+GeoSeq       four_modules   0.208333        0.0                       0.0
+             three_modules  0.250000        0.0                       0.0
+normal_array four_modules   0.416667        0.5                       0.5
+             three_modules  0.500000        0.5                       0.5
+{"elapsed_seconds": 41.66341480000119, "seeds": [0, 1, 2, 7, 42, 100, 20261118], "seed42_agreement": [{"input": "single_cell reference", "max_seed42_error": 4.440892098500626e-16}, {"input": "single_cell audit", "max_seed42_error": 4.440892098500626e-16}, {"input": "GeoSeq B", "max_seed42_error": 2.220446049250313e-16}, {"input": "GeoSeq D", "max_seed42_error": 9.71445146547012e-17}, {"input": "normal audit", "max_seed42_error": 2.220446049250313e-16}], "plan_sha256": "b170991dbde45768e7c4d973c3667fb40e0c6732c1a23d9dd2b92a8b0b9e04b1", "scope": "seven seeds, three fixed data roles, no thresholds or genes changed"}

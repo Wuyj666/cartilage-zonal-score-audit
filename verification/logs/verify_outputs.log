@@ -1,0 +1,15 @@
+{
+  "comparison_files": 78,
+  "passed": 78,
+  "failed": 0,
+  "absolute_tolerance": 1e-12,
+  "relative_tolerance": 0,
+  "max_absolute_numeric_difference": 0.0,
+  "anchors": {
+    "OA_donor_conditions": 8,
+    "OA_SZ_absent_all_7_seeds": true,
+    "OA_contrasts_NE_all_7_seeds": true,
+    "15_figure_files_exist": true
+  },
+  "scope": "Recomputed v2, identifier comparison, seven-seed analysis, figure source tables and score arrays; chronological run metadata and image binary hashes excluded."
+}

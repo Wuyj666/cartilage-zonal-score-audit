@@ -1,0 +1,47 @@
+[
+  {
+    "file": "Figure_1.png",
+    "pixel_identical": true,
+    "shape": [
+      2884,
+      3214,
+      3
+    ]
+  },
+  {
+    "file": "Figure_2.png",
+    "pixel_identical": true,
+    "shape": [
+      3245,
+      3214,
+      3
+    ]
+  },
+  {
+    "file": "Figure_3.png",
+    "pixel_identical": true,
+    "shape": [
+      2284,
+      3514,
+      3
+    ]
+  },
+  {
+    "file": "Figure_4.png",
+    "pixel_identical": true,
+    "shape": [
+      2794,
+      3214,
+      3
+    ]
+  },
+  {
+    "file": "Figure_S1_seed42.png",
+    "pixel_identical": true,
+    "shape": [
+      2584,
+      3214,
+      3
+    ]
+  }
+]

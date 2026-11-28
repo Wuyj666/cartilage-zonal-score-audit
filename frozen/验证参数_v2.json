@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "frozen_at": "2026-11-18T20:07:22.121942+08:00",
+  "gene_sets": {
+    "SZ": [
+      "PRG4",
+      "CLDN3",
+      "CLDN6",
+      "S100A4",
+      "S100A6",
+      "LGALS1",
+      "LHFPL6",
+      "IGFBP5",
+      "CRTAC1",
+      "GDF5"
+    ],
+    "MZ": [
+      "COL2A1",
+      "COL11A1",
+      "ACAN",
+      "HAPLN1",
+      "COMP",
+      "MATN3",
+      "CILP",
+      "SOX9",
+      "FRZB",
+      "DKK1",
+      "PRELP"
+    ],
+    "DZ": [
+      "COL10A1",
+      "RUNX2",
+      "VEGFA",
+      "SPP1",
+      "IBSP",
+      "SNORC",
+      "ALPL",
+      "PTHLH",
+      "IHH",
+      "BMP2"
+    ],
+    "CZ": [
+      "IBSP",
+      "SNORC",
+      "COL1A1",
+      "COL1A2",
+      "SPP1",
+      "BGLAP",
+      "PDPN",
+      "TNFRSF11B",
+      "FN1",
+      "POSTN"
+    ]
+  },
+  "seed": 42,
+  "ctrl_size": 50,
+  "n_bins": 25,
+  "ctrl_as_ref": true,
+  "endpoints": [
+    "MMP13",
+    "ADAMTS5"
+  ],
+  "sc_donors": {
+    "normal": "GSM6797150",
+    "OA": "GSM6797157"
+  },
+  "sc_qc": {
+    "min_genes": 200,
+    "max_genes": 6000,
+    "max_mito_fraction_exclusive": 0.2
+  },
+  "bulk_qc": {
+    "min_counts": 1000,
+    "min_genes": 200
+  },
+  "bulk_qc_stress": {
+    "min_counts": 10000,
+    "min_genes": 1000
+  },
+  "aliases": {
+    "C2orf82": "SNORC"
+  },
+  "plan_sha256": "addb2637fa1adb744c3e4c0cf622987753fcda7a9cf5ddeee67983efdb3cfb91"
+}

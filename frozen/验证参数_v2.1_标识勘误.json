@@ -1,0 +1,11 @@
+{
+  "version": "2.1 identifier correction",
+  "recorded_at": "2026-11-18T20:12:21.783834+08:00",
+  "aliases_addition": {
+    "LHFP": "LHFPL6"
+  },
+  "source": "https://rest.genenames.org/fetch/symbol/LHFPL6",
+  "HGNC": "HGNC:6586",
+  "GPL6244_probe": "7971150",
+  "reason": "Official previous symbol resolves an existing row; no change to biological target set. Correction made after initial normal array results; those results retained."
+}

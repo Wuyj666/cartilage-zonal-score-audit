@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this version of the analysis package."
+title: "Anatomical transferability of published cartilage zonal scores and consequences for catabolic transcript attribution"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Yujia
+version: 1.0.0-rc2
