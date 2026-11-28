@@ -5,4 +5,9 @@ type: software
 authors:
   - family-names: Wu
     given-names: Yujia
-version: 1.0.0-rc2
+    orcid: "https://orcid.org/0009-0008-8033-3361"
+    affiliation: "Taikang Medical School (School of Basic Medical Sciences), Wuhan University, Wuhan 430071, China"
+version: v1.0-cmpb
+date-released: 2026-11-28
+doi: 10.5281/zenodo.24624478
+repository-code: "https://github.com/Wuyj666/cartilage-zonal-score-audit"
