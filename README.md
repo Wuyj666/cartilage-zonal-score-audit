@@ -2,7 +2,7 @@
 
 Reproducibility materials for **Anatomical transferability of published cartilage zonal scores and consequences for catabolic transcript attribution**. Author: Yujia Wu, Wuhan University.
 
-This is a **local release candidate (1.0.0-rc2)**. No public repository or archive DOI has been created. Original code is licensed under MIT and author-created derived results under CC BY 4.0; see LICENSE_DECISION.md for scope. Third-party licenses are included separately.
+This is release **v1.0-cmpb**, archived on GitHub (https://github.com/Wuyj666/cartilage-zonal-score-audit) and Zenodo (https://doi.org/10.5281/zenodo.24624478). Original code is licensed under MIT and author-created derived results under CC BY 4.0; see LICENSE_DECISION.md for scope. Third-party licenses are included separately.
 
 ## What this package does
 
@@ -101,7 +101,7 @@ The frozen seeds are `0, 1, 2, 7, 42, 100, 20261118`. No additional seed, gene, 
 
 Public matrix and annotation sources, original data-generating studies, and software citations are listed in `DATA_SOURCES.md`. Input files total approximately 181 MiB. The full source matrices are downloaded separately; copyright-protected article PDFs and internal review correspondence are excluded.
 
-Original code is licensed under MIT; author-created derived tables and results are licensed under CC BY 4.0. See LICENSE_DECISION.md for scope. Third-party source retains its included license. GEO/HGNC/GENCODE files retain their source terms and attribution. `CITATION.cff` describes this local candidate; add a genuine repository URL and archive DOI after publication. No placeholder DOI is presented as a real identifier.
+Original code is licensed under MIT; author-created derived tables and results are licensed under CC BY 4.0. See LICENSE_DECISION.md for scope. Third-party source retains its included license. GEO/HGNC/GENCODE files retain their source terms and attribution. `CITATION.cff` records the public repository URL and Zenodo archive DOI for this release.
 
 ## Manuscript v5 synchronization (27 November 2026)
 
